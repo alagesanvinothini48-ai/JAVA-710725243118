@@ -1,0 +1,15 @@
+import java.util.Scanner;
+public class even {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter your marks:");
+        int marks = sc.nextInt();
+        if (marks%2==0){
+            System.out.println("marks is even");
+        }else{
+            System.out.println("mark is odd");
+        }
+        sc.close();
+    }
+    
+}
